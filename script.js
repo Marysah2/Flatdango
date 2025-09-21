@@ -1,5 +1,5 @@
 // Flatdango App Script
-const API_URL = 'http://localhost:3000';
+const API_URL = 'http://localhost:3001';
 const filmsList = document.getElementById('films');
 const poster = document.getElementById('poster');
 const title = document.getElementById('title');
